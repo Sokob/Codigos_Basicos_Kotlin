@@ -1,0 +1,29 @@
+fun main() {
+ // Variable tipo explicita
+  	var Valor_Decimal: Double   = 16.6
+  	var Valor_Entero: Int = 8;
+  	var Valor_Char: Char = 'A';
+  	var Valor_String: String = "String";
+  	var Valor_Bool: Boolean = true;
+  
+ // Variable tipo implicita 
+  	var Doble = 15.5;
+  	var Entero = 4;
+  	var Caracter = 'B';
+  	var Palabra = "Palabra";
+  	var Falso = true;
+
+ // Constante tipo explicita
+	val Valor_Dec: Double = 10.1;
+    val Valor_Ent: Int = 4;
+    val Valor_Cha: Char = 'C';
+    val Valor_Str: String = "frase";
+    val Valor_Bol: Boolean = false;
+    
+ // Constante tipo implicita
+    val Centimetros = 0.3;
+    val Objeto = 'r';
+    val Clima_nublado = false;
+    val Numero_telefono = 656357822;
+    val Grupo = 'B';
+}
